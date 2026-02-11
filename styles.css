@@ -1,0 +1,13 @@
+.equipment-label {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    width: 100px;
+    height: 25px;
+}
+
+.equipment-name {
+    color: white;
+    font-style: italic;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
