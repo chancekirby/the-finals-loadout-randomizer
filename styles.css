@@ -11,6 +11,8 @@
     color: white;
     font-style: italic;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20%;
+    text-align: center;
 }
 
 .equipment-image {

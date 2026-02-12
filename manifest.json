@@ -1,0 +1,121 @@
+{
+  "heavy": {
+    "gadgets": [
+      "Anti-Gravity Cube.png",
+      "Barricade.png",
+      "C4.png",
+      "Dome Shield.png",
+      "Explosive Mine.png",
+      "Flashbang.png",
+      "Frag Grenade.png",
+      "Gas Grenade.png",
+      "Goo Grenade.png",
+      "Healing Emitter.png",
+      "Lockbolt.png",
+      "Proximity Sensor.png",
+      "Pyro Grenade.png",
+      "Pyro Mine.png",
+      "RPG-7.png",
+      "Smoke Grenade.png"
+    ],
+    "specializations": [
+      "Charge ‘N’ Slam.png",
+      "Goo Gun.png",
+      "Mesh Shield.png",
+      "Winch Claw.png"
+    ],
+    "weapons": [
+      "50 Akimbo.png",
+      "BFR Titan.png",
+      "Flamethrower.png",
+      "KS-23.png",
+      "Lewis Gun.png",
+      "M134 Minigun.png",
+      "M60.png",
+      "MGL32.png",
+      "SA1216.png",
+      "ShAK-50.png",
+      "Sledgehammer.png",
+      "Spear.png"
+    ]
+  },
+  "light": {
+    "gadgets": [
+      "Breach Charge.png",
+      "Flashbang.png",
+      "Frag Grenade.png",
+      "Gas Grenade.png",
+      "Gateway.png",
+      "Glitch Grenade.png",
+      "Goo Grenade.png",
+      "Gravity Vortex.png",
+      "Infuser.png",
+      "Nullifier.png",
+      "Pyro Grenade.png",
+      "Smoke Grenade.png",
+      "Sonar Grenade.png",
+      "Thermal Bore.png",
+      "Tracking Dart.png",
+      "Vanishing Bomb.png"
+    ],
+    "specializations": [
+      "Cloaking Device.png",
+      "Evasive Dash.png",
+      "Grappling Hook.png"
+    ],
+    "weapons": [
+      "93R.png",
+      "ARN-220.png",
+      "Dagger.png",
+      "LH1.png",
+      "M11.png",
+      "M26 Matter.png",
+      "Recurve Bow.png",
+      "SH1900.png",
+      "SR-84.png",
+      "Sword.png",
+      "Throwing Knives.png",
+      "V9S.png",
+      "XP-54.png"
+    ]
+  },
+  "medium": {
+    "gadgets": [
+      "APS Turret.png",
+      "Breach Drill.png",
+      "Data Reshaper.png",
+      "Defibrillator.png",
+      "Explosive Mine.png",
+      "Flashbang.png",
+      "Frag Grenade.png",
+      "Gas Grenade.png",
+      "Gas Mine.png",
+      "Glitch Trap.png",
+      "Goo Grenade.png",
+      "Jump Pad.png",
+      "Proximity Sensor.png",
+      "Pyro Grenade.png",
+      "Smoke Grenade.png",
+      "Zipline.png"
+    ],
+    "specializations": [
+      "Dematerializer.png",
+      "Guardian Turret.png",
+      "Healing Beam.png"
+    ],
+    "weapons": [
+      "AKM.png",
+      "CB-01 Repeater.png",
+      "Cerberus 12GA.png",
+      "CL-40.png",
+      "Dual Blades.png",
+      "FAMAS.png",
+      "FCAR.png",
+      "Model 1887.png",
+      "P90.png",
+      "Pike-556.png",
+      "R.357.png",
+      "Riot Shield.png"
+    ]
+  }
+}

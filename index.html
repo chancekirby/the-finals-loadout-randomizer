@@ -7,27 +7,28 @@
 </head>
 <body>
 <div class="container-fluid d-flex justify-content-center align-items-center flex-column">
-    <button class="btn btn-primary shadow-none" style="margin: 10px;">Randomize</button>
+    <button id="randomizeBtn" class="btn btn-primary shadow-none" style="margin: 10px;">Randomize</button>
+    <h4 id="class" style="display: none; text-align: center; color: black;"></h4>
     <div class="d-flex justify-content-center gap-2 align-items-start flex-nowrap">
         <div class="d-flex flex-column align-items-center">
             <h1 class="loudout-group-label">Specialization</h1>
             <div class="d-flex" style="border-top: .5px solid black; padding: .1rem;">
-                <equipment-card image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
+                <equipment-card id="specialization" image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
             </div>
     
         </div>
         <div class="d-flex flex-column align-items-center">
             <h1 class="loudout-group-label">Weapon</h1>
             <div class="d-flex" style="border-top: .5px solid black; padding: .1rem;">
-                <equipment-card image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
+                <equipment-card id="weapon" image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
             </div>
         </div>
         <div class="d-flex flex-column align-items-center">
             <h1 class="loudout-group-label">Gadgets</h1>
             <div class="d-flex gap-1" style="border-top: .5px solid black; padding: .1rem;">
-                <equipment-card image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
-                <equipment-card image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
-                <equipment-card image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
+                <equipment-card id="gadget1" image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
+                <equipment-card id="gadget2" image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
+                <equipment-card id="gadget3" image="assets/placeholder.png" name="" class="equipment-image rounded-top"></equipment-card>
             </div>
         </div>
     </div>
